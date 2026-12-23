@@ -1,26 +1,52 @@
 {
     "version":  "1.0.0",
-    "released_at":  "2026-12-20",
+    "released_at":  "2026-12-24",
     "notes_zh_tw":  "RAIDCraft 1.0.0 正式版",
     "notes_en":  "RAIDCraft 1.0.0 Release",
     "platforms":  {
                       "windows":  {
                                       "url":  "RaidCraft-1.0.0-Windows-Universal-Setup.exe",
-                                      "sha256":  "43d255a01a6f7144290441dcf3ae3f1fef3d717e8d41fd597848b879078ef8ca",
-                                      "size_bytes":  15508312,
+                                      "sha256":  "07f53ae2ec79da36bd013f6fc5bb74e841f158f3d6a81a1c43d6c9324188ee95",
+                                      "size_bytes":  15620726,
                                       "driver_version":  "0.1.0.12"
                                   },
                       "macos":  {
                                     "url":  "RaidCraft-1.0.0-macOS-Universal.pkg",
-                                    "sha256":  "32d5d04bc92483bafd028c8599c8285a28bf11d6483a9cddb052c5b12e38ba1d",
-                                    "size_bytes":  11132060,
-                                    "driver_version":  "62"
+                                    "sha256":  "464a0837b4efbffc0370bfe06e1a0ff954379d30f0e37c159e323fba2d09c95c",
+                                    "size_bytes":  11372307,
+                                    "driver_version":  "75"
                                 },
                       "linux":  {
                                     "url":  "RaidCraft-linux-universal.tar.gz",
-                                    "sha256":  "10f2be6eff5b23325e4350bb3ee178a59fcf1f1f51224ae73a3e3781a0d0b573",
-                                    "size_bytes":  12431832,
+                                    "sha256":  "309646107bbf60c9b52e574384650064543ab95f65af6701364c1920b39095fa",
+                                    "size_bytes":  12611058,
                                     "driver_version":  "ublk"
                                 }
-                  }
+                  },
+    "lite":  {
+                 "version":  "1.0.0",
+                 "released_at":  "2026-12-24",
+                 "notes_zh_tw":  "RAIDCraft Lite 1.0.0 正式版（支援建立 RAID 0/1、既有陣列完整讀寫、自動保留較新系統驅動、S.M.A.R.T. 主動報警）",
+                 "notes_en":  "RAIDCraft Lite 1.0.0 Release (RAID 0/1 creation, existing array R/W mount, keeps newer system driver, S.M.A.R.T. alerts)",
+                 "platforms":  {
+                                   "windows":  {
+                                                   "url":  "RaidCraftLite-1.0.0-Windows-Universal-Setup.exe",
+                                                   "sha256":  "1def2b40ae80fabe9a622d6fb9fe8b8cee6d9bf553917379e2ef332ca35559b6",
+                                                   "size_bytes":  11576181,
+                                                   "driver_version":  "0.1.0.12"
+                                               },
+                                   "macos":  {
+                                                 "url":  "RaidCraftLite-1.0.0-macOS-Universal.pkg",
+                                                 "sha256":  "a8c39988bd8480429118e5600be96076c8dd5eab7747fc6b17ddec65bc0bb3ce",
+                                                 "size_bytes":  10048946,
+                                                 "driver_version":  "75"
+                                             },
+                                   "linux":  {
+                                                 "url":  "RaidCraftLite-linux-universal.tar.gz",
+                                                 "sha256":  "cdbb791cdea86c8ca631447455258c82fdd4a0a8658c5f3c32c786e7b27213c8",
+                                                 "size_bytes":  9302697,
+                                                 "driver_version":  "ublk"
+                                             }
+                               }
+             }
 }
