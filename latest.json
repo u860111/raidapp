@@ -65,5 +65,40 @@
                                                        "size_bytes":  2791604
                                                    }
                                      }
-                   }
+                   },
+    "syncraft":  {
+                     "version":  "0.2.0",
+                     "build":  45,
+                     "released_at":  "2026-12-28",
+                     "min_macos":  "11.0",
+                     "notes_zh_tw":  "SynCraft 正式版（Windows 11 x64/ARM64 與 Linux x86_64/ARM64 單一 Universal 多國語言安裝/反安裝包、內建 RAIDCraft 驅動自動比對更新、共用 RAIDCraft 線上更新清單）。",
+                     "notes_en":  "SynCraft Release (Windows 11 x64/ARM64 \u0026 Linux x86_64/ARM64 single Universal 21-language installer/uninstaller, auto-versioned RAIDCraft driver bundling, shared RAIDCraft online update manifest).",
+                     "mandatory":  false,
+                     "platforms":  {
+                                       "windows":  {
+                                                       "version":  "0.14.0",
+                                                       "url":  "SynCraft-0.14.0-Windows-Universal-Setup.exe",
+                                                       "filename":  "SynCraft-0.14.0-Windows-Universal-Setup.exe",
+                                                       "sha256":  "36720c87f538334ebead9a0812d933f8bdb70c9c11b0e4d0a7172aa9755e3b59",
+                                                       "size_bytes":  17761620,
+                                                       "driver_version":  "0.14.0"
+                                                   },
+                                       "linux":  {
+                                                     "version":  "0.14.0",
+                                                     "url":  "SynCraft-0.14.0-linux-universal.tar.gz",
+                                                     "filename":  "SynCraft-0.14.0-linux-universal.tar.gz",
+                                                     "sha256":  "16ab0624d541f3459d0a11540eb3405574a982d1a807c3a2b79f56749d92bcbe",
+                                                     "size_bytes":  16204241,
+                                                     "driver_version":  "fuse3"
+                                                 },
+                                       "macos":  {
+                                                     "version":  "0.2.0",
+                                                     "url":  "SynCraft-0.2.0-macos.pkg",
+                                                     "filename":  "SynCraft-0.2.0-macos.pkg",
+                                                     "sha256":  "d27fbe3fbe9cdd5ba3ec74bd6c920f6ad5836052bf9fc7b7012344f60d662ebc",
+                                                     "size_bytes":  16343278,
+                                                     "driver_version":  "fskit"
+                                                 }
+                                   }
+                 }
 }
