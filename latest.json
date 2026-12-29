@@ -49,56 +49,68 @@
                                              }
                                }
              },
-    "ejectcraft":  {
-                       "version":  "1.0.0",
-                       "build":  100,
-                       "released_at":  "2026-12-27",
-                       "min_macos":  "13.0",
-                       "notes_zh_tw":  "EjectCraft 1.0.0 正式版（Thunderbolt/USB HUB 安全退出、支援 RAIDCraft/SoftRAID/Apple RAID/SynCraft、21 國語言與內建反安裝程式）。",
-                       "notes_en":  "EjectCraft 1.0.0 Release (Thunderbolt/USB Hub safe ejection, RAIDCraft/SoftRAID/Apple RAID/SynCraft support, 21 languages, built-in uninstaller).",
-                       "mandatory":  false,
-                       "platforms":  {
-                                         "macos":  {
-                                                       "url":  "EjectCraft-1.0.0-macOS-Universal.app.zip",
-                                                       "filename":  "EjectCraft-1.0.0-macOS-Universal.app.zip",
-                                                       "sha256":  "e63d5afda8471da5c236b4594c4d2beaa7bbccda06c2cab225e5b58fa237b22e",
-                                                       "size_bytes":  2791604
-                                                   }
-                                     }
-                   },
     "syncraft":  {
                      "version":  "0.2.0",
                      "build":  45,
                      "released_at":  "2026-12-28",
                      "min_macos":  "11.0",
-                     "notes_zh_tw":  "SynCraft 正式版（Windows 11 x64/ARM64 與 Linux x86_64/ARM64 單一 Universal 多國語言安裝/反安裝包、內建 RAIDCraft 驅動自動比對更新、共用 RAIDCraft 線上更新清單）。",
-                     "notes_en":  "SynCraft Release (Windows 11 x64/ARM64 \u0026 Linux x86_64/ARM64 single Universal 21-language installer/uninstaller, auto-versioned RAIDCraft driver bundling, shared RAIDCraft online update manifest).",
+                     "notes_zh_tw":  "SynCraft 正式版（macOS Apple 公證版含 LUKS1/2 並發高速加密讀寫與彩蛋更新、Windows 11 x64/ARM64 含 LUKS1/2 VAES+QD8 與熱插拔修復、Linux x86_64/ARM64 Universal，皆內建最新 RAIDCraft 驅動自動比對更新）。",
+                     "notes_en":  "SynCraft Release (Apple-notarized macOS Universal with high-throughput concurrent LUKS1/2 encrypted I/O \u0026 Easter Egg update, Windows 11 x64/ARM64 with LUKS1/2 VAES+QD8 \u0026 hotplug fix, Linux x86_64/ARM64 Universal, auto-versioned RAIDCraft driver bundling).",
                      "mandatory":  false,
                      "platforms":  {
                                        "windows":  {
                                                        "version":  "0.14.0",
                                                        "url":  "SynCraft-0.14.0-Windows-Universal-Setup.exe",
                                                        "filename":  "SynCraft-0.14.0-Windows-Universal-Setup.exe",
-                                                       "sha256":  "36720c87f538334ebead9a0812d933f8bdb70c9c11b0e4d0a7172aa9755e3b59",
-                                                       "size_bytes":  17761620,
+                                                       "sha256":  "99fc16def618ca7ee1ccf12ad25cc6ed697871b8d388ed2455a74f986f3383dd",
+                                                       "size_bytes":  17965141,
                                                        "driver_version":  "0.14.0"
                                                    },
                                        "linux":  {
                                                      "version":  "0.14.0",
                                                      "url":  "SynCraft-0.14.0-linux-universal.tar.gz",
                                                      "filename":  "SynCraft-0.14.0-linux-universal.tar.gz",
-                                                     "sha256":  "16ab0624d541f3459d0a11540eb3405574a982d1a807c3a2b79f56749d92bcbe",
-                                                     "size_bytes":  16204241,
+                                                     "sha256":  "1429a98980a47eec389366307c2c0eb477730c4f0e92fc4bb3767240eeae927d",
+                                                     "size_bytes":  16492554,
                                                      "driver_version":  "fuse3"
                                                  },
                                        "macos":  {
                                                      "version":  "0.2.0",
                                                      "url":  "SynCraft-0.2.0-macos.pkg",
                                                      "filename":  "SynCraft-0.2.0-macos.pkg",
-                                                     "sha256":  "d27fbe3fbe9cdd5ba3ec74bd6c920f6ad5836052bf9fc7b7012344f60d662ebc",
-                                                     "size_bytes":  16343278,
+                                                     "sha256":  "15434395bdb338b887938e1460e1e4147be931960f87ae6bbaf14610746db6ef",
+                                                     "size_bytes":  15351562,
                                                      "driver_version":  "fskit"
                                                  }
                                    }
-                 }
+                 },
+    "ejectcraft":  {
+                       "version":  "1.0.1",
+                       "build":  102,
+                       "released_at":  "2026-12-29",
+                       "min_macos":  "11.0",
+                       "notes_zh_tw":  "EjectCraft 1.0.1 正式版（修正 Windows USB4/Thunderbolt/USB HUB 拓樸與實際連線速率判斷、跨 HUB RAID 支援、21 國語言、明暗/隨系統自動主題與內建反安裝程式）。",
+                       "notes_en":  "EjectCraft 1.0.1 Release (Windows USB4/Thunderbolt/USB Hub topology \u0026 IOCTL link-speed fix, cross-hub RAID support, 21 languages, Light/Dark/Auto theme, built-in uninstaller).",
+                       "mandatory":  false,
+                       "platforms":  {
+                                         "macos":  {
+                                                       "url":  "EjectCraft-1.0.1-macOS-Universal.app.zip",
+                                                       "filename":  "EjectCraft-1.0.1-macOS-Universal.app.zip",
+                                                       "sha256":  "573e4ef0edf0f70f4736da8dc905727f68068bc0fdf7f1b86e14a962c025f9e6",
+                                                       "size_bytes":  3315280
+                                                   },
+                                         "windows":  {
+                                                         "url":  "EjectCraft-1.0.1-Windows-Universal-Setup.exe",
+                                                         "filename":  "EjectCraft-1.0.1-Windows-Universal-Setup.exe",
+                                                         "sha256":  "1010152eb9cca6280530551323451d6f84a14065f597faf3b7b17110eda2e315",
+                                                         "size_bytes":  13232439
+                                                     },
+                                         "linux":  {
+                                                       "url":  "EjectCraft-1.0.1-linux-universal.tar.gz",
+                                                       "filename":  "EjectCraft-1.0.1-linux-universal.tar.gz",
+                                                       "sha256":  "af1a0e689bfa2db023a4fddb7c0947f5ae3c40bb8d4d52b4a515ea4b9ac137ba",
+                                                       "size_bytes":  12789021
+                                                   }
+                                     }
+                   }
 }
