@@ -96,20 +96,20 @@
                                          "macos":  {
                                                        "url":  "EjectCraft-1.0.1-macOS-Universal.app.zip",
                                                        "filename":  "EjectCraft-1.0.1-macOS-Universal.app.zip",
-                                                       "sha256":  "573e4ef0edf0f70f4736da8dc905727f68068bc0fdf7f1b86e14a962c025f9e6",
-                                                       "size_bytes":  3315280
+                                                       "sha256":  "bff607a4c880c382af961e09bc20bf8bfc65cc9a618a51bc2d08a82bc2ff4a61",
+                                                       "size_bytes":  3320633
                                                    },
                                          "windows":  {
                                                          "url":  "EjectCraft-1.0.1-Windows-Universal-Setup.exe",
                                                          "filename":  "EjectCraft-1.0.1-Windows-Universal-Setup.exe",
-                                                         "sha256":  "1010152eb9cca6280530551323451d6f84a14065f597faf3b7b17110eda2e315",
-                                                         "size_bytes":  13232439
+                                                         "sha256":  "53ae5cb7f171c7352d8e7f6b10dde10c5eb71d0a0ca5856b0c2abf055d65af5b",
+                                                         "size_bytes":  13253989
                                                      },
                                          "linux":  {
                                                        "url":  "EjectCraft-1.0.1-linux-universal.tar.gz",
                                                        "filename":  "EjectCraft-1.0.1-linux-universal.tar.gz",
-                                                       "sha256":  "af1a0e689bfa2db023a4fddb7c0947f5ae3c40bb8d4d52b4a515ea4b9ac137ba",
-                                                       "size_bytes":  12789021
+                                                       "sha256":  "5c0f075354c148670e4cbe998f65820c14b3873284c0fcb826e3cae5b0bccf8f",
+                                                       "size_bytes":  12801551
                                                    }
                                      }
                    }
